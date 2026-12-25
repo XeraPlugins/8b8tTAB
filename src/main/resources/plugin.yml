@@ -1,0 +1,15 @@
+name: 8b8tTAB
+main: me.gb8.tablist.TabListPlugin
+version: '${project.version}'
+author: 8b8tTeam
+description: Header and footer for the 8b8t auth server's player list
+api-version: '26.3'
+folia-supported: true
+commands:
+  tablist:
+    description: Reloads the tab list config
+    usage: /tablist reload
+    permission: 8b8ttab.reload
+permissions:
+  8b8ttab.reload:
+    default: op
