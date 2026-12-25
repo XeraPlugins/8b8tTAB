@@ -4,6 +4,7 @@ import io.papermc.paper.threadedregions.scheduler.ScheduledTask;
 import net.kyori.adventure.text.Component;
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandSender;
+import org.bukkit.configuration.file.YamlConfiguration;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.EventPriority;
@@ -11,12 +12,14 @@ import org.bukkit.event.Listener;
 import org.bukkit.event.player.PlayerJoinEvent;
 import org.bukkit.plugin.java.JavaPlugin;
 
+import java.io.File;
 import java.util.List;
 
 /** Shows the header and footer from config.yml in the player list. Works on Paper and Folia. */
 public final class TabListPlugin extends JavaPlugin implements Listener {
     private volatile String header = "";
     private volatile String footer = "";
+    private volatile Languages languages;
     private ScheduledTask task;
 
     @Override
@@ -35,6 +38,9 @@ public final class TabListPlugin extends JavaPlugin implements Listener {
 
     /** Reads the config and restarts the refresh, which also sends the new text to everyone. */
     private void load() {
+        File file = new File(getDataFolder(), "languages.yml");
+        if (!file.exists()) saveResource("languages.yml", false);
+        languages = new Languages(YamlConfiguration.loadConfiguration(file));
         boolean on = getConfig().getBoolean("header-footer.enabled", true);
         header = on ? String.join("\n", getConfig().getStringList("header-footer.header")) : "";
         footer = on ? String.join("\n", getConfig().getStringList("header-footer.footer")) : "";
@@ -48,9 +54,11 @@ public final class TabListPlugin extends JavaPlugin implements Listener {
     private void send(Player player) {
         int online = getServer().getOnlinePlayers().size();
         int max = getServer().getMaxPlayers();
+        Languages text = languages;
+        String language = text.pick(player.locale());
         player.sendPlayerListHeaderAndFooter(
-            TabText.render(header, player.getName(), player.getPing(), online, max),
-            TabText.render(footer, player.getName(), player.getPing(), online, max));
+            TabText.render(text.fill(header, language), player.getName(), player.getPing(), online, max),
+            TabText.render(text.fill(footer, language), player.getName(), player.getPing(), online, max));
     }
 
     @EventHandler(priority = EventPriority.MONITOR)

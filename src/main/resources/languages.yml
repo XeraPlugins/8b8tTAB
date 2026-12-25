@@ -1,0 +1,220 @@
+# The text for each language. config.yml decides where each line goes.
+# Players see their own Minecraft language, or English if it isn't here.
+# \n starts a new line. After editing, run: /tablist reload
+
+en:
+  login: "Please login or register to play 8b8t."
+  premium: "If you cannot click &a[YES]&6 or &c[NO]&6, run &a/premium&6 or &c/cracked&6."
+  players: "Players connected to the Limbo:"
+  email: "We strongly recommend that all players link an email address\n to their 8b8t account for added security and password recovery purposes.\n If you lose access to your account and do not have an email linked, we will not be able to reset your password."
+  stuck: "If you are stuck here re-log. If you still cannot connect, the server may be restarting."
+
+ar:
+  login: "يرجى تسجيل الدخول أو إنشاء حساب للعب على 8b8t."
+  premium: "إذا لم تتمكن من النقر على الأزرار، فاكتب أحد هذين الأمرين:\n&a[YES] &6= &a/premium   &c[NO] &6= &c/cracked"
+  players: "اللاعبون المتصلون بـ Limbo:"
+  email: "ننصح بشدة جميع اللاعبين بربط بريد إلكتروني\nبحسابهم في 8b8t لمزيد من الأمان ولاستعادة كلمة المرور.\nإذا فقدت الوصول إلى حسابك ولم يكن لديك بريد مرتبط، فلن نتمكن من إعادة تعيين كلمة المرور."
+  stuck: "إذا علقت هنا فأعد الاتصال. وإذا لم تتمكن من الدخول بعد ذلك، فقد يكون السيرفر قيد إعادة التشغيل."
+
+bg:
+  login: "Влез или се регистрирай, за да играеш в 8b8t."
+  premium: "Ако не можеш да кликнеш &a[YES]&6 или &c[NO]&6, напиши &a/premium&6 или &c/cracked&6."
+  players: "Играчи, свързани към Limbo:"
+  email: "Силно препоръчваме на всички играчи да свържат имейл адрес\nс 8b8t акаунта си за повече сигурност и възстановяване на паролата.\nАко загубиш достъп до акаунта си и нямаш свързан имейл, няма да можем да сменим паролата ти."
+  stuck: "Ако си заседнал тук, влез отново. Ако пак не можеш да се свържеш, сървърът може да се рестартира."
+
+bn:
+  login: "8b8t খেলতে লগইন বা রেজিস্টার করো।"
+  premium: "&a[YES]&6 বা &c[NO]&6 ক্লিক করতে না পারলে &a/premium&6 বা &c/cracked&6 লেখো।"
+  players: "Limbo তে সংযুক্ত খেলোয়াড়:"
+  email: "বাড়তি নিরাপত্তা ও পাসওয়ার্ড পুনরুদ্ধারের জন্য\nসব খেলোয়াড়কে 8b8t অ্যাকাউন্টে ইমেইল লিঙ্ক করার জোর পরামর্শ দিচ্ছি।\nইমেইল লিঙ্ক না থাকলে অ্যাকাউন্টের অ্যাক্সেস হারালে আমরা পাসওয়ার্ড রিসেট করতে পারব না।"
+  stuck: "এখানে আটকে গেলে আবার যোগ দাও। তারপরও সংযোগ না হলে সার্ভার হয়তো রিস্টার্ট হচ্ছে।"
+
+cs:
+  login: "Pro hraní na 8b8t se přihlas nebo zaregistruj."
+  premium: "Pokud nemůžeš kliknout na &a[YES]&6 nebo &c[NO]&6, napiš &a/premium&6 nebo &c/cracked&6."
+  players: "Hráči připojení k Limbu:"
+  email: "Všem hráčům důrazně doporučujeme propojit si s účtem 8b8t\ne-mailovou adresu kvůli vyššímu zabezpečení a obnově hesla.\nPokud ztratíš přístup k účtu a nemáš propojený e-mail, nebudeme moci tvé heslo obnovit."
+  stuck: "Pokud ses tu zasekl, připoj se znovu. Pokud se stále nemůžeš připojit, server se možná restartuje."
+
+de:
+  login: "Bitte melde dich an oder registriere dich, um auf 8b8t zu spielen."
+  premium: "Wenn du &a[YES]&6 oder &c[NO]&6 nicht anklicken kannst, gib &a/premium&6 oder &c/cracked&6 ein."
+  players: "Mit dem Limbo verbundene Spieler:"
+  email: "Wir empfehlen allen Spielern dringend, eine E-Mail-Adresse mit ihrem\n8b8t-Konto zu verknüpfen, für mehr Sicherheit und zum Wiederherstellen des Passworts.\nWenn du den Zugriff auf dein Konto verlierst und keine E-Mail verknüpft hast, können wir dein Passwort nicht zurücksetzen."
+  stuck: "Wenn du hier festhängst, verbinde dich neu. Klappt es immer noch nicht, startet der Server möglicherweise gerade neu."
+
+es:
+  login: "Inicia sesión o regístrate para jugar en 8b8t."
+  premium: "Si no puedes hacer clic en &a[YES]&6 o &c[NO]&6, usa &a/premium&6 o &c/cracked&6."
+  players: "Jugadores conectados al Limbo:"
+  email: "Recomendamos encarecidamente a todos los jugadores que vinculen un correo\na su cuenta de 8b8t para mayor seguridad y para recuperar la contraseña.\nSi pierdes el acceso a tu cuenta y no tienes un correo vinculado, no podremos restablecer tu contraseña."
+  stuck: "Si te quedaste atascado aquí, vuelve a entrar. Si sigues sin poder conectarte, puede que el servidor se esté reiniciando."
+
+fa:
+  login: "برای بازی در 8b8t وارد شو یا ثبت‌نام کن."
+  premium: "اگر نمی‌توانی روی دکمه‌ها کلیک کنی، یکی از این دستورها را بنویس:\n&a[YES] &6= &a/premium   &c[NO] &6= &c/cracked"
+  players: "بازیکنان متصل به Limbo:"
+  email: "به همه بازیکنان اکیداً توصیه می‌کنیم یک ایمیل\nبه حساب 8b8t خود وصل کنند تا امنیت بیشتر شود و رمز عبور قابل بازیابی باشد.\nاگر دسترسی به حسابت را از دست بدهی و ایمیلی وصل نکرده باشی، نمی‌توانیم رمز عبورت را بازنشانی کنیم."
+  stuck: "اگر اینجا گیر کرده‌ای، دوباره وارد شو. اگر باز هم وصل نشدی، شاید سرور در حال راه‌اندازی مجدد باشد."
+
+fil:
+  login: "Mag-login o mag-register para makapaglaro sa 8b8t."
+  premium: "Kung hindi mo ma-click ang &a[YES]&6 o &c[NO]&6, i-type ang &a/premium&6 o &c/cracked&6."
+  players: "Mga player na nakakonekta sa Limbo:"
+  email: "Mahigpit naming inirerekomenda na mag-link ang lahat ng player ng email\nsa kanilang 8b8t account para sa dagdag na seguridad at pag-recover ng password.\nKung mawalan ka ng access sa account mo at walang naka-link na email, hindi namin mare-reset ang password mo."
+  stuck: "Kung na-stuck ka rito, mag-relog. Kung hindi ka pa rin makakonekta, baka nagre-restart ang server."
+
+fr:
+  login: "Veuillez vous connecter ou vous inscrire pour jouer sur 8b8t."
+  premium: "Si vous ne pouvez pas cliquer sur &a[YES]&6 ou &c[NO]&6, tapez &a/premium&6 ou &c/cracked&6."
+  players: "Joueurs connectés au Limbo :"
+  email: "Nous recommandons vivement à tous les joueurs de lier une adresse e-mail\nà leur compte 8b8t pour plus de sécurité et pour récupérer leur mot de passe.\nSi vous perdez l'accès à votre compte sans e-mail lié, nous ne pourrons pas réinitialiser votre mot de passe."
+  stuck: "Si vous êtes bloqué ici, reconnectez-vous. Si vous ne pouvez toujours pas vous connecter, le serveur est peut-être en train de redémarrer."
+
+he:
+  login: "יש להתחבר או להירשם כדי לשחק ב-8b8t."
+  premium: "אם אינך מצליח ללחוץ על הכפתורים, הקלד אחת מהפקודות האלה:\n&a[YES] &6= &a/premium   &c[NO] &6= &c/cracked"
+  players: "שחקנים המחוברים ל-Limbo:"
+  email: "אנו ממליצים בחום לכל השחקנים לקשר כתובת אימייל\nלחשבון ה-8b8t שלהם לאבטחה נוספת ולשחזור סיסמה.\nאם תאבד גישה לחשבון ואין אימייל מקושר, לא נוכל לאפס את הסיסמה שלך."
+  stuck: "אם נתקעת כאן, התחבר מחדש. אם עדיין אי אפשר להתחבר, ייתכן שהשרת מופעל מחדש."
+
+hi:
+  login: "8b8t खेलने के लिए लॉगिन या रजिस्टर करें।"
+  premium: "अगर आप &a[YES]&6 या &c[NO]&6 पर क्लिक नहीं कर पा रहे हैं, तो &a/premium&6 या &c/cracked&6 लिखें।"
+  players: "Limbo से जुड़े खिलाड़ी:"
+  email: "हम सभी खिलाड़ियों को सलाह देते हैं कि अतिरिक्त सुरक्षा और पासवर्ड रिकवरी\nके लिए अपने 8b8t अकाउंट से ईमेल ज़रूर लिंक करें।\nअगर आप अकाउंट का एक्सेस खो देते हैं और ईमेल लिंक नहीं है, तो हम आपका पासवर्ड रीसेट नहीं कर पाएंगे।"
+  stuck: "अगर आप यहाँ अटक गए हैं तो दोबारा जुड़ें। फिर भी कनेक्ट न हो तो सर्वर शायद रीस्टार्ट हो रहा है।"
+
+hu:
+  login: "Jelentkezz be vagy regisztrálj, hogy játszhass a 8b8t-n."
+  premium: "Ha nem tudsz a &a[YES]&6 vagy &c[NO]&6 gombra kattintani, írd be: &a/premium&6 vagy &c/cracked&6."
+  players: "A Limbóhoz csatlakozott játékosok:"
+  email: "Minden játékosnak erősen ajánljuk, hogy kapcsoljon e-mail-címet\na 8b8t-fiókjához a nagyobb biztonság és a jelszó-helyreállítás érdekében.\nHa elveszíted a hozzáférést a fiókodhoz, és nincs hozzákapcsolt e-mail, nem tudjuk visszaállítani a jelszavadat."
+  stuck: "Ha itt ragadtál, lépj be újra. Ha továbbra sem tudsz csatlakozni, lehet, hogy a szerver éppen újraindul."
+
+id:
+  login: "Silakan login atau daftar untuk bermain di 8b8t."
+  premium: "Kalau kamu tidak bisa klik &a[YES]&6 atau &c[NO]&6, ketik &a/premium&6 atau &c/cracked&6."
+  players: "Pemain yang terhubung ke Limbo:"
+  email: "Kami sangat menyarankan semua pemain menautkan alamat email\nke akun 8b8t mereka untuk keamanan tambahan dan pemulihan kata sandi.\nKalau kamu kehilangan akses ke akunmu dan belum menautkan email, kami tidak bisa mereset kata sandimu."
+  stuck: "Kalau kamu tersangkut di sini, masuk ulang. Kalau masih tidak bisa terhubung, server mungkin sedang restart."
+
+it:
+  login: "Accedi o registrati per giocare su 8b8t."
+  premium: "Se non riesci a cliccare &a[YES]&6 o &c[NO]&6, usa &a/premium&6 o &c/cracked&6."
+  players: "Giocatori connessi al Limbo:"
+  email: "Consigliamo vivamente a tutti i giocatori di collegare un indirizzo email\nal proprio account 8b8t per maggiore sicurezza e per recuperare la password.\nSe perdi l'accesso al tuo account e non hai un'email collegata, non potremo reimpostare la tua password."
+  stuck: "Se sei bloccato qui, rientra. Se ancora non riesci a connetterti, il server potrebbe essere in fase di riavvio."
+
+ja:
+  login: "8b8t で遊ぶにはログインまたは登録してください。"
+  premium: "&a[YES]&6 や &c[NO]&6 をクリックできない場合は、&a/premium&6 または &c/cracked&6 を実行してください。"
+  players: "Limbo に接続中のプレイヤー:"
+  email: "セキュリティ強化とパスワード復旧のため、\nすべてのプレイヤーに 8b8t アカウントへのメールアドレス連携を強くおすすめします。\nメールを連携せずにアカウントにアクセスできなくなった場合、パスワードをリセットすることはできません。"
+  stuck: "ここから進めない場合は再接続してください。それでも接続できない場合は、サーバーが再起動中の可能性があります。"
+
+ko:
+  login: "8b8t를 플레이하려면 로그인하거나 회원가입하세요."
+  premium: "&a[YES]&6 또는 &c[NO]&6를 클릭할 수 없다면 &a/premium&6 또는 &c/cracked&6를 입력하세요."
+  players: "Limbo에 접속 중인 플레이어:"
+  email: "보안 강화와 비밀번호 복구를 위해\n모든 플레이어가 8b8t 계정에 이메일을 연결할 것을 강력히 권장합니다.\n이메일을 연결하지 않은 상태에서 계정에 접근할 수 없게 되면 비밀번호를 재설정해 드릴 수 없습니다."
+  stuck: "여기서 멈춰 있다면 다시 접속하세요. 그래도 접속되지 않으면 서버가 재시작 중일 수 있습니다."
+
+lt:
+  login: "Prisijunk arba užsiregistruok, kad galėtum žaisti 8b8t."
+  premium: "Jei negali paspausti &a[YES]&6 arba &c[NO]&6, įvesk &a/premium&6 arba &c/cracked&6."
+  players: "Prie Limbo prisijungę žaidėjai:"
+  email: "Visiems žaidėjams primygtinai rekomenduojame susieti el. pašto adresą\nsu savo 8b8t paskyra dėl didesnio saugumo ir slaptažodžio atkūrimo.\nJei prarasi prieigą prie paskyros ir neturėsi susieto el. pašto, negalėsime atkurti tavo slaptažodžio."
+  stuck: "Jei čia užstrigai, prisijunk iš naujo. Jei vis tiek nepavyksta prisijungti, serveris galbūt paleidžiamas iš naujo."
+
+ms:
+  login: "Sila log masuk atau daftar untuk bermain 8b8t."
+  premium: "Jika anda tidak dapat klik &a[YES]&6 atau &c[NO]&6, taip &a/premium&6 atau &c/cracked&6."
+  players: "Pemain yang disambungkan ke Limbo:"
+  email: "Kami amat mengesyorkan semua pemain memautkan alamat e-mel\nke akaun 8b8t mereka untuk keselamatan tambahan dan pemulihan kata laluan.\nJika anda hilang akses ke akaun anda dan tiada e-mel dipautkan, kami tidak dapat menetapkan semula kata laluan anda."
+  stuck: "Jika anda tersekat di sini, masuk semula. Jika masih tidak dapat menyambung, pelayan mungkin sedang dimulakan semula."
+
+nl:
+  login: "Log in of registreer je om op 8b8t te spelen."
+  premium: "Kun je niet op &a[YES]&6 of &c[NO]&6 klikken, typ dan &a/premium&6 of &c/cracked&6."
+  players: "Spelers verbonden met de Limbo:"
+  email: "We raden alle spelers sterk aan om een e-mailadres te koppelen\naan hun 8b8t-account voor extra beveiliging en wachtwoordherstel.\nAls je de toegang tot je account verliest en geen e-mail hebt gekoppeld, kunnen we je wachtwoord niet resetten."
+  stuck: "Zit je hier vast, log dan opnieuw in. Kun je nog steeds geen verbinding maken, dan is de server misschien aan het herstarten."
+
+pl:
+  login: "Zaloguj się lub zarejestruj, aby grać na 8b8t."
+  premium: "Jeśli nie możesz kliknąć &a[YES]&6 lub &c[NO]&6, wpisz &a/premium&6 lub &c/cracked&6."
+  players: "Gracze połączeni z Limbo:"
+  email: "Zdecydowanie zalecamy wszystkim graczom połączenie adresu e-mail\nz kontem 8b8t dla większego bezpieczeństwa i odzyskiwania hasła.\nJeśli stracisz dostęp do konta i nie masz połączonego e-maila, nie będziemy mogli zresetować twojego hasła."
+  stuck: "Jeśli tu utkniesz, wejdź ponownie. Jeśli nadal nie możesz się połączyć, serwer może się właśnie restartować."
+
+pt:
+  login: "Inicia sessão ou regista-te para jogar no 8b8t."
+  premium: "Se não conseguires clicar em &a[YES]&6 ou &c[NO]&6, usa &a/premium&6 ou &c/cracked&6."
+  players: "Jogadores ligados ao Limbo:"
+  email: "Recomendamos vivamente que todos os jogadores associem um email\nà sua conta 8b8t para maior segurança e recuperação da palavra-passe.\nSe perderes o acesso à tua conta e não tiveres um email associado, não poderemos repor a tua palavra-passe."
+  stuck: "Se ficaste preso aqui, volta a entrar. Se mesmo assim não conseguires ligar-te, o servidor pode estar a reiniciar."
+
+ro:
+  login: "Autentifică-te sau înregistrează-te ca să joci pe 8b8t."
+  premium: "Dacă nu poți apăsa pe &a[YES]&6 sau &c[NO]&6, scrie &a/premium&6 sau &c/cracked&6."
+  players: "Jucători conectați la Limbo:"
+  email: "Recomandăm cu tărie tuturor jucătorilor să conecteze o adresă de email\nla contul lor 8b8t pentru securitate sporită și recuperarea parolei.\nDacă pierzi accesul la cont și nu ai un email conectat, nu îți vom putea reseta parola."
+  stuck: "Dacă te-ai blocat aici, reconectează-te. Dacă tot nu te poți conecta, este posibil ca serverul să se repornească."
+
+ru:
+  login: "Войдите или зарегистрируйтесь, чтобы играть на 8b8t."
+  premium: "Если не получается нажать &a[YES]&6 или &c[NO]&6, введите &a/premium&6 или &c/cracked&6."
+  players: "Игроков в Limbo:"
+  email: "Мы настоятельно рекомендуем всем игрокам привязать почту\nк аккаунту 8b8t для дополнительной защиты и восстановления пароля.\nЕсли вы потеряете доступ к аккаунту без привязанной почты, мы не сможем сбросить ваш пароль."
+  stuck: "Если вы застряли здесь, перезайдите. Если подключиться всё равно не удаётся, возможно, сервер перезапускается."
+
+th:
+  login: "กรุณาเข้าสู่ระบบหรือลงทะเบียนเพื่อเล่น 8b8t"
+  premium: "หากคลิก &a[YES]&6 หรือ &c[NO]&6 ไม่ได้ ให้พิมพ์ &a/premium&6 หรือ &c/cracked&6"
+  players: "ผู้เล่นที่เชื่อมต่อกับ Limbo:"
+  email: "เราขอแนะนำอย่างยิ่งให้ผู้เล่นทุกคนเชื่อมอีเมล\nกับบัญชี 8b8t เพื่อเพิ่มความปลอดภัยและใช้กู้คืนรหัสผ่าน\nหากคุณเข้าบัญชีไม่ได้และไม่ได้เชื่อมอีเมลไว้ เราจะไม่สามารถรีเซ็ตรหัสผ่านให้คุณได้"
+  stuck: "หากค้างอยู่ที่นี่ ให้เข้าใหม่อีกครั้ง หากยังเชื่อมต่อไม่ได้ เซิร์ฟเวอร์อาจกำลังรีสตาร์ท"
+
+tr:
+  login: "8b8t'de oynamak için giriş yap veya kayıt ol."
+  premium: "&a[YES]&6 veya &c[NO]&6 seçeneğine tıklayamıyorsan &a/premium&6 veya &c/cracked&6 yaz."
+  players: "Limbo'ya bağlı oyuncular:"
+  email: "Tüm oyunculara, ek güvenlik ve şifre kurtarma için\n8b8t hesaplarına bir e-posta adresi bağlamalarını önemle tavsiye ederiz.\nHesabına erişimini kaybedersen ve bağlı bir e-postan yoksa şifreni sıfırlayamayız."
+  stuck: "Burada takılı kaldıysan yeniden gir. Hâlâ bağlanamıyorsan sunucu yeniden başlatılıyor olabilir."
+
+uk:
+  login: "Увійди або зареєструйся, щоб грати на 8b8t."
+  premium: "Якщо не вдається натиснути &a[YES]&6 або &c[NO]&6, введи &a/premium&6 або &c/cracked&6."
+  players: "Гравців у Limbo:"
+  email: "Наполегливо радимо всім гравцям прив'язати електронну пошту\nдо акаунта 8b8t для додаткового захисту та відновлення пароля.\nЯкщо втратиш доступ до акаунта без прив'язаної пошти, ми не зможемо скинути твій пароль."
+  stuck: "Якщо ти застряг тут, перезайди. Якщо підключитися все одно не вдається, можливо, сервер перезапускається."
+
+ur:
+  login: "8b8t کھیلنے کے لیے لاگ اِن یا رجسٹر کریں۔"
+  premium: "اگر آپ بٹنوں پر کلک نہیں کر سکتے تو ان میں سے ایک کمانڈ لکھیں:\n&a[YES] &6= &a/premium   &c[NO] &6= &c/cracked"
+  players: "لمبو (Limbo) سے جڑے کھلاڑی:"
+  email: "ہم تمام کھلاڑیوں کو پرزور مشورہ دیتے ہیں کہ اضافی سیکیورٹی اور پاس ورڈ کی بحالی\nکے لیے اپنے 8b8t اکاؤنٹ سے ای میل لنک کریں۔\nاگر آپ اپنے اکاؤنٹ تک رسائی کھو دیں اور ای میل لنک نہ ہو تو ہم آپ کا پاس ورڈ ری سیٹ نہیں کر سکیں گے۔"
+  stuck: "اگر آپ یہاں پھنس گئے ہیں تو دوبارہ جوائن کریں۔ پھر بھی کنیکٹ نہ ہو تو شاید سرور ری اسٹارٹ ہو رہا ہے۔"
+
+vi:
+  login: "Vui lòng đăng nhập hoặc đăng ký để chơi 8b8t."
+  premium: "Nếu không bấm được &a[YES]&6 hoặc &c[NO]&6, hãy gõ &a/premium&6 hoặc &c/cracked&6."
+  players: "Người chơi đang kết nối với Limbo:"
+  email: "Chúng tôi đặc biệt khuyên mọi người chơi liên kết địa chỉ email\nvới tài khoản 8b8t để tăng bảo mật và khôi phục mật khẩu.\nNếu bạn mất quyền truy cập tài khoản mà chưa liên kết email, chúng tôi sẽ không thể đặt lại mật khẩu cho bạn."
+  stuck: "Nếu bạn bị kẹt ở đây, hãy vào lại. Nếu vẫn không kết nối được, có thể máy chủ đang khởi động lại."
+
+zh:
+  login: "请登录或注册以游玩 8b8t。"
+  premium: "如果无法点击 &a[YES]&6 或 &c[NO]&6，请输入 &a/premium&6 或 &c/cracked&6。"
+  players: "已连接到 Limbo 的玩家："
+  email: "我们强烈建议所有玩家为 8b8t 账号绑定邮箱，\n以提高安全性并用于找回密码。\n如果你无法登录账号且没有绑定邮箱，我们将无法重置你的密码。"
+  stuck: "如果卡在这里，请重新登录。如果仍然无法连接，服务器可能正在重启。"
+
+zh_tw:
+  login: "請登入或註冊以遊玩 8b8t。"
+  premium: "如果無法點擊 &a[YES]&6 或 &c[NO]&6，請輸入 &a/premium&6 或 &c/cracked&6。"
+  players: "已連線到 Limbo 的玩家："
+  email: "我們強烈建議所有玩家為 8b8t 帳號連結電子郵件，\n以提高安全性並用於找回密碼。\n如果你無法登入帳號且沒有連結電子郵件，我們將無法重設你的密碼。"
+  stuck: "如果卡在這裡，請重新登入。如果仍然無法連線，伺服器可能正在重新啟動。"

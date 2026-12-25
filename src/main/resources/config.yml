@@ -3,6 +3,7 @@
 # Colours:      &0-&9 and &a-&f, or hex like &#ff8800
 # Styles:       &l bold, &o italic, &n underline, &m strikethrough, &r reset
 # Placeholders: %online%  %maxplayers%  %player%  %ping%
+# Translated:   %login%  %premium%  %players%  %email%  %stuck%  (text is in languages.yml)
 
 header-footer:
   enabled: true
@@ -10,18 +11,16 @@ header-footer:
   - ''
   - '&98builders&78tools'
   - ''
-  - '&6Please login or register to play 8b8t.'
-  - '&6Players connected to the Limbo: &6&l%online%'
+  - '&6%login%'
+  - '&6%premium%'
+  - ''
+  - '&6%players% &6&l%online%'
   - ''
   footer:
   - ''
-  - |-
-    &6We strongly recommend that all players link an email address
-     to their 8b8t account for added security and password recovery purposes.
-     If you lose access to your account and do not have an email linked, we will not be able to reset your password.
+  - '&6%email%'
   - ''
-  - '&4If you are stuck here re-log. If you still cannot connect, the server may
-    be restarting.'
+  - '&4%stuck%'
   - ''
   - '                                                                                                                                                    '
 
