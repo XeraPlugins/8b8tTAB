@@ -15,7 +15,10 @@ jobs:
           distribution: temurin
           java-version: 25
           cache: maven
-      - run: mvn -B package
+      - name: Test against Folia 26.3
+        run: mvn -B test -Dapi.group=dev.folia -Dapi.artifact=folia-api -Dapi.version=26.3.build.29-stable
+      - name: Build against Paper 1.21.10
+        run: mvn -B clean package
       - name: Release
         env:
           GH_TOKEN: ${{ github.token }}

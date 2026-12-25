@@ -7,7 +7,10 @@
     <packaging>jar</packaging>
 
     <properties>
-        <maven.compiler.release>25</maven.compiler.release>
+        <maven.compiler.release>21</maven.compiler.release>
+        <api.group>io.papermc.paper</api.group>
+        <api.artifact>paper-api</api.artifact>
+        <api.version>1.21.10-R0.1-SNAPSHOT</api.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
@@ -20,10 +23,10 @@
 
     <dependencies>
         <dependency>
-            <!-- Only Paper API is used, so the same jar runs on Paper and Folia. -->
-            <groupId>dev.folia</groupId>
-            <artifactId>folia-api</artifactId>
-            <version>26.3.build.29-stable</version>
+            <!-- Built on the oldest supported version; CI also tests it against Folia 26.3. -->
+            <groupId>${api.group}</groupId>
+            <artifactId>${api.artifact}</artifactId>
+            <version>${api.version}</version>
             <scope>provided</scope>
         </dependency>
         <dependency>
