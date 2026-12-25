@@ -20,6 +20,7 @@ public final class TabListPlugin extends JavaPlugin implements Listener {
     private volatile String header = "";
     private volatile String footer = "";
     private volatile Languages languages;
+    private volatile boolean onlySelf;
     private ScheduledTask task;
 
     @Override
@@ -44,10 +45,18 @@ public final class TabListPlugin extends JavaPlugin implements Listener {
         boolean on = getConfig().getBoolean("header-footer.enabled", true);
         header = on ? String.join("\n", getConfig().getStringList("header-footer.header")) : "";
         footer = on ? String.join("\n", getConfig().getStringList("header-footer.footer")) : "";
+        boolean showAgain = onlySelf && !getConfig().getBoolean("only-show-self", true);
+        onlySelf = getConfig().getBoolean("only-show-self", true);
+        if (showAgain) {
+            for (Player player : getServer().getOnlinePlayers()) updateNames(player);
+        }
         long ticks = Math.max(1, getConfig().getLong("refresh-interval", 1000) / 50);
         if (task != null) task.cancel();
         task = getServer().getGlobalRegionScheduler().runAtFixedRate(this, t -> {
-            for (Player player : getServer().getOnlinePlayers()) send(player);
+            for (Player player : getServer().getOnlinePlayers()) {
+                send(player);
+                if (onlySelf) updateNames(player);
+            }
         }, 1L, ticks);
     }
 
@@ -64,6 +73,26 @@ public final class TabListPlugin extends JavaPlugin implements Listener {
     @EventHandler(priority = EventPriority.MONITOR)
     public void onJoin(PlayerJoinEvent event) {
         send(event.getPlayer());
+        if (!onlySelf) return;
+        // Now, not at the next refresh, so names never flash up for a moment.
+        for (Player player : getServer().getOnlinePlayers()) updateNames(player);
+    }
+
+    /** Hides everyone else's name from this player's list, or shows them again. On Folia this needs the player's thread. */
+    private void updateNames(Player viewer) {
+        if (!getServer().isOwnedByCurrentRegion(viewer)) {
+            viewer.getScheduler().run(this, t -> listOthers(viewer), null);
+            return;
+        }
+        listOthers(viewer);
+    }
+
+    private void listOthers(Player viewer) {
+        for (Player other : getServer().getOnlinePlayers()) {
+            if (other.equals(viewer) || !viewer.canSee(other)) continue;
+            if (onlySelf) viewer.unlistPlayer(other);
+            else viewer.listPlayer(other);
+        }
     }
 
     @Override

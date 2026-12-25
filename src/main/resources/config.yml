@@ -24,5 +24,8 @@ header-footer:
   - ''
   - '                                                                                                                                                    '
 
+# Players only see their own name in the list, not everyone else's.
+only-show-self: true
+
 # How often the tab list updates, in milliseconds.
 refresh-interval: 1000
