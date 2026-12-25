@@ -1,28 +1,29 @@
 # 8b8tTAB. After editing, run: /tablist reload
 #
-# Colours:      &0-&9 and &a-&f, or any hex colour like &#ff8800
+# Colours:      &0-&9 and &a-&f, or hex like &#ff8800
 # Styles:       &l bold, &o italic, &n underline, &m strikethrough, &r reset
-#               A colour carries on to the lines below it until the next one.
-# Placeholders: %online%  %max%  %player%  %ping%
+# Placeholders: %online%  %maxplayers%  %player%  %ping%
 
-# How often the text (and the player count) updates.
-refresh-seconds: 1
-
-header:
+header-footer:
+  enabled: true
+  header:
   - ''
   - '&98builders&78tools'
   - ''
   - '&6Please login or register to play 8b8t.'
   - '&6Players connected to the Limbo: &6&l%online%'
   - ''
-
-footer:
+  footer:
   - ''
-  - '&6We strongly recommend that all players link an email address'
-  - '&6to their 8b8t account for added security and password recovery purposes.'
-  - '&6If you lose access to your account and do not have an email linked, we will not be able to reset your password.'
+  - |-
+    &6We strongly recommend that all players link an email address
+     to their 8b8t account for added security and password recovery purposes.
+     If you lose access to your account and do not have an email linked, we will not be able to reset your password.
   - ''
-  - '&4If you are stuck here re-log. If you still cannot connect, the server may be restarting.'
+  - '&4If you are stuck here re-log. If you still cannot connect, the server may
+    be restarting.'
   - ''
-  # Spaces only: this sets how wide the tab list is.
   - '                                                                                                                                                    '
+
+# How often the tab list updates, in milliseconds.
+refresh-interval: 1000

@@ -10,4 +10,6 @@ Runs on Paper and Folia 26.3 (Java 25).
 
 `/tablist reload` needs op or the `8b8ttab.reload` permission. It also works from the console.
 
-Colours use `&` codes (`&6`, `&l`) or hex (`&#ff8800`). Placeholders: `%online%`, `%max%`, `%player%`, `%ping%`.
+The config is the `header-footer` part of TAB's, without the rest.
+
+Colours use `&` codes (`&6`, `&l`) or hex (`&#ff8800`). Placeholders: `%online%`, `%maxplayers%`, `%player%`, `%ping%`.

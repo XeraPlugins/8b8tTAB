@@ -35,9 +35,10 @@ public final class TabListPlugin extends JavaPlugin implements Listener {
 
     /** Reads the config and restarts the refresh, which also sends the new text to everyone. */
     private void load() {
-        header = String.join("\n", getConfig().getStringList("header"));
-        footer = String.join("\n", getConfig().getStringList("footer"));
-        long ticks = 20L * Math.max(1, getConfig().getInt("refresh-seconds", 1));
+        boolean on = getConfig().getBoolean("header-footer.enabled", true);
+        header = on ? String.join("\n", getConfig().getStringList("header-footer.header")) : "";
+        footer = on ? String.join("\n", getConfig().getStringList("header-footer.footer")) : "";
+        long ticks = Math.max(1, getConfig().getLong("refresh-interval", 1000) / 50);
         if (task != null) task.cancel();
         task = getServer().getGlobalRegionScheduler().runAtFixedRate(this, t -> {
             for (Player player : getServer().getOnlinePlayers()) send(player);

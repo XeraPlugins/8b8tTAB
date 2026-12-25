@@ -19,7 +19,7 @@ final class TabText {
     static Component render(String text, String player, int ping, int online, int max) {
         return colour(text
             .replace("%online%", Integer.toString(online))
-            .replace("%max%", Integer.toString(max))
+            .replace("%maxplayers%", Integer.toString(max))
             .replace("%ping%", Integer.toString(ping))
             .replace("%player%", player));
     }
